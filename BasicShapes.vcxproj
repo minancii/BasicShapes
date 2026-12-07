@@ -142,9 +142,11 @@
   <ItemGroup>
     <ClCompile Include="BasicShape.cpp" />
     <ClCompile Include="BasicShapes.cpp" />
+    <ClCompile Include="Circle.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BasicShape.h" />
+    <ClInclude Include="Circle.h" />
     <ClInclude Include="Validation.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
