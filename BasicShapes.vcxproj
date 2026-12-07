@@ -140,7 +140,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="BasicShape.cpp" />
     <ClCompile Include="BasicShapes.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BasicShape.h" />
+    <ClInclude Include="Validation.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
